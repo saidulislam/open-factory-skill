@@ -8,9 +8,9 @@ A single file skill for turning a verified engineering task into a repeatable wo
 2. In your project root, put the file at `.claude/skills/open-factory/SKILL.md` for Claude Code or `.agents/skills/open-factory/SKILL.md` for Codex.
 3. Open a new session from the project root. In Claude Code, invoke `/open-factory`. In Codex CLI, type `$` and select `open-factory` from the skill picker. Then give the agent a concrete task:
 
-   > Check whether the Runs page opens the requested run. Show that the check catches a response that displays a different run. Capture the verified process if we will use it on every release.
+   > Review the grip in this fight. Replay the same inputs and camera on both builds. Show where the check catches a loose looking grip even when the geometry audit passes. Capture the verified procedure if we will repeat it.
 
-A successful run returns the task outcome, the command and results for the passing case and the planted failure, and the blueprint location if the work will recur. If the agent could only inspect part of the path, it should say which part.
+A successful run returns the task outcome, the checks you ran and evidence from the passing case and the failure it catches, and the blueprint location if the work will recur. If the agent could only inspect part of the path, it should say which part.
 
 ## Configure it for your repository
 
